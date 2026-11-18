@@ -4,13 +4,13 @@ public:
         
         int n= s.length();
         int i=0;
-        int c=0;
+        int count=0;
         while( i< n){
             if( s[i]!=s[i+1]){
-                c++;
+                count++;
             }
             i=i+2;
         }
-        return c;
+        return count;
     }
 };
