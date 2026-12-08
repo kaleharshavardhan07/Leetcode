@@ -33,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0263-ugly-number](https://github.com/kaleharshavardhan07/Leetcode/tree/main/0263-ugly-number/) | Easy |
+| [0264-ugly-number-ii](https://github.com/kaleharshavardhan07/Leetcode/tree/main/0264-ugly-number-ii/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kaleharshavardhan07/Leetcode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kaleharshavardhan07/Leetcode/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/kaleharshavardhan07/Leetcode/tree/main/1406-stone-game-iii/) | Hard |
@@ -99,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0264-ugly-number-ii](https://github.com/kaleharshavardhan07/Leetcode/tree/main/0264-ugly-number-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/kaleharshavardhan07/Leetcode/tree/main/1406-stone-game-iii/) | Hard |
 ## Game Theory
 | Problem Name | Difficulty |
@@ -116,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0264-ugly-number-ii](https://github.com/kaleharshavardhan07/Leetcode/tree/main/0264-ugly-number-ii/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/kaleharshavardhan07/Leetcode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
@@ -149,4 +152,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0264-ugly-number-ii](https://github.com/kaleharshavardhan07/Leetcode/tree/main/0264-ugly-number-ii/) | Medium |
 <!---LeetCode Topics End-->
