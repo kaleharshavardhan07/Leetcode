@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/kaleharshavardhan07/Leetcode/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/kaleharshavardhan07/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
@@ -62,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1732-find-the-highest-altitude](https://github.com/kaleharshavardhan07/Leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/kaleharshavardhan07/Leetcode/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [2256-minimum-average-difference](https://github.com/kaleharshavardhan07/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/kaleharshavardhan07/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3070-count-submatrices-with-top-left-element-and-sum-less-than-k/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -120,6 +122,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0264-ugly-number-ii](https://github.com/kaleharshavardhan07/Leetcode/tree/main/0264-ugly-number-ii/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/kaleharshavardhan07/Leetcode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/kaleharshavardhan07/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kaleharshavardhan07/Leetcode/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 ## Sliding Window
